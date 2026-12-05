@@ -1,0 +1,1 @@
+{"buildCommand": "mkdir -p public && cp 'index (1).html' public/index.html", "outputDirectory": "public", "framework": null}
